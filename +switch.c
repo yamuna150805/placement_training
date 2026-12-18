@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    int dd,mm,yyyy,totalsum=0;
+    int dd,mm,yyyy,totalsum=0  ;
     scanf("%d %d %d",&dd,&mm,&yyyy);
     switch(mm-1)
     {
